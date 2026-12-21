@@ -9,3 +9,7 @@ gpg --import public.asc
 gpg --import-ownertrust < ownertrust.txt
 rm -f private-full.asc
 gpg --list-secret-keys --keyid-format long --with-subkey-fingerprint
+
+
+
+gpg --keyserver hkps://keyserver.ubuntu.com --recv-keys 3F2932AC0DF7420672238910E09B0C5566708427
