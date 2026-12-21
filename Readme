@@ -1,0 +1,11 @@
+Fingerprint
+3F2932AC0DF7420672238910E09B0C5566708427
+
+
+
+gpg --decrypt private-full.asc.gpg > private-full.asc
+gpg --import private-full.asc
+gpg --import public.asc
+gpg --import-ownertrust < ownertrust.txt
+rm -f private-full.asc
+gpg --list-secret-keys --keyid-format long --with-subkey-fingerprint
